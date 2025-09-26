@@ -1,0 +1,24 @@
+Wav2Lip requires python3.7 or python33.8 to run
+python 3.7 is preferred
+All dependencies for running the script are included in the requirements.txt file, 
+
+"pip install -r requirements.txt" will do the trick
+
+Download wav2lip model with 
+---------# wget "https://huggingface.co/numz/wav2lip_studio/resolve/main/Wav2lip/wav2lip.pth"
+and save to the checkpoints directory
+
+To generate a video, identify your audio and picture files and save them to the inputs folder then edit the generateaudio.sh script to match the names of the audio and picture files for example
+
+##############################################
+    --face inputs/img.jpg \
+    --audio inputs/audio.mp3
+##############################################
+
+Change img.jpg to match your image file name (please include the file extension)
+Change audio.mp3 to match your image file name (don't forget to include the file extension too)
+
+the generated output will be in the results folder
+
+
+To generate a video, open a terminal window and run ./generatevideo.sh
